@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; frame-src 'self' about: blob:; object-src blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="referrer" content="no-referrer">
+<title>We Read Lab · Sign in</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='10' fill='%2307655e'/%3E%3Cpath d='M6 9Q12 8 17 12V27Q13 23 6 24M30 9Q24 8 19 12V27Q23 23 30 24' fill='%23fff5dc'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;color:#142646;background:#f7f9f6;font-family:'Avenir Next','Segoe UI',Arial,sans-serif}
+body.reading{overflow:hidden}
+.gate{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:36px 5vw;background:radial-gradient(ellipse at 13% 22%,#ddf3ed66,transparent 57%),#f7f9f6}
+.wrap{width:min(100%,966px)}
+.card{display:grid;grid-template-columns:47fr 53fr;overflow:hidden;border:1px solid #172a4712;border-radius:32px;box-shadow:0 28px 82px -30px #15374728,0 2px 8px #14203a05;background:#fff}
+.cover{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;padding:48px 11% 28px;min-height:548px;background:linear-gradient(148deg,#d8f5e7,#d0f0ef 54%,#c5e6f4)}
+.brand{font-size:25px;letter-spacing:-1.2px;line-height:1.25;font-weight:800}
+.brand span{color:#00665c}
+.coverCopy{margin-top:57px}
+.overline{display:flex;align-items:center;gap:10px;color:#075e58;font-size:12px;font-weight:750;letter-spacing:1.45px;text-transform:uppercase}
+.overline:before{content:'';width:28px;height:2px;background:#168c7d}
+h1,h2,p{margin:0}
+h1{font-size:clamp(36px,4.8vw,57px);letter-spacing:-.058em;line-height:1.08;margin-bottom:12px;margin-top:12px}
+.period{color:#324c60;font-size:17px;line-height:1.4}
+.scene{position:absolute;left:2%;bottom:3%;width:96%;max-height:49%;z-index:-1}
+.formPane{display:flex;align-items:center;justify-content:center;padding:53px 11% 46px}
+form{width:100%;max-width:360px}
+h2{font-size:36px;letter-spacing:-.048em;line-height:1.15}
+.explain{font-size:16px;line-height:1.6;color:#586879;margin:8px 0 28px}
+label{display:block;font-size:15px;font-weight:650;margin:20px 0 8px}
+.field{display:flex;align-items:center;gap:12px;border:1.5px solid #cdd8dd;background:#fcfdfd;border-radius:13px;padding:0 15px;color:#55697e}
+.field:focus-within{box-shadow:0 0 0 4px #e5f5f0;border-color:#097566;background:white}
+button,input{font:inherit}
+input{width:100%;min-width:0;padding:14px 0;line-height:1.5;color:#122442;background:none;outline:none;border:none}
+button{cursor:pointer;color:inherit;border:0;display:inline-flex;align-items:center;justify-content:center}
+button:focus-visible{outline:3px solid #007e75;outline-offset:3px}
+button:disabled{cursor:wait;opacity:.85}
+.ico{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#show{background:none;width:44px;height:44px;border-radius:12px;margin-right:-11px;flex:none}
+#show:hover{background:#eef6f4;color:#07685d}
+#show[aria-pressed=false] .slash{display:none}
+#submit{display:flex;gap:12px;margin-top:27px;border-radius:14px;background:#142646;color:white;font-weight:700;padding:16px;width:100%;line-height:1.4;transition:background .16s}
+#submit:hover{background:#075f57}
+#message{margin-top:14px;font-size:14px;line-height:1.45;color:#09675f;min-height:21px}
+#message.error{color:#a22c2c}
+.access{color:#586879;font-size:13px;line-height:1.5;display:flex;align-items:center;gap:7px}
+.access svg{color:#087369;width:17px;height:17px}
+.credits{display:flex;justify-content:space-between;color:#677681;font-size:13px;padding:20px 8px 0;align-items:center}
+#reader{position:fixed;inset:0;display:block;border:0;background:white;width:100%;height:100%;z-index:2}
+@media(max-width:790px){.gate{padding:26px 5vw}.card{grid-template-columns:1fr;border-radius:24px}.wrap{max-width:495px}.cover{min-height:0;padding:27px 7% 28px}.brand{font-size:21px}.coverCopy{margin-top:28px}.overline{font-size:10px}.overline:before{width:20px}h1{font-size:clamp(28px,7.65vw,38px);margin:7px 0 6px}.period{font-size:14px}.scene{width:37%;right:0;left:auto;bottom:9%;max-height:84%}.formPane{padding:30px 7% 28px}form{max-width:100%}h2{font-size:29px}.explain{font-size:15px;margin:6px 0 22px}label{margin-top:16px}#message{min-height:13px}.credits{font-size:12px;padding:16px 3px 0}}
+@media(max-width:380px){.gate{padding:14px 3.5vw}.period{font-size:12.5px}.scene{right:-2%}.access{font-size:12px}.formPane{padding:24px 7%}.credits{font-size:11px}}
+</style>
+</head>
+<body>
+<main id="gate" class="gate">
+<div class="wrap">
+<div class="card">
+<section class="cover">
+<div class="brand">We Read <span>Lab</span></div>
+<div class="coverCopy">
+<div class="overline">Key2Enable</div>
+<h1>Term 1 report</h1>
+<p class="period">September – December 2026</p>
+</div>
+<svg aria-hidden="true" viewBox="0 0 420 272" class="scene" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M99 149C99 117 211 154 228 106C244 65 166 79 203 120S269 102 297 68" stroke="#15948c" stroke-width="2.8" stroke-dasharray="6 10"/>
+<path d="M51 92h16M59 84v16M323 174h22m-11-11v22M167 44h12m-6-6v12" stroke="#eb9140" stroke-width="4"/>
+<path d="M108 67q0 14 13 14-13 1-13 14-2-13-14-14 12 0 14-14ZM258 177q1 17 16 17-15 2-16 17-1-16-17-17 16-1 17-17Z" fill="#fffdf4" stroke="#fffdf4" stroke-width="2"/>
+<g stroke="#162f4f" stroke-width="2.2" transform="translate(28 109) rotate(-10 80 80) scale(2.04)"><ellipse cx="40" cy="67" rx="30" ry="5.5" fill="#123754" stroke="none" opacity=".12"/><path fill="#28978b" d="M8 26q19-6 32 4 14-10 32-4v38Q54 61 40 68 25 62 8 64Z"/><path fill="#fff9e9" d="M12 18q17-3 28 6 11-9 28-6v39q-16-2-28 5-12-7-28-5Z"/><path d="M40 24v38M19 39l13 2M19 46l13 2M47 34l14-3M47 41l14-3" stroke="#76aaa6"/><path fill="#fa947c" d="M20 17v15l5-4 5 4V18Z"/></g>
+<g stroke="#162f4f" stroke-width="2.2" transform="translate(270 0) rotate(-4 53 56) scale(1.38)"><ellipse cx="37" cy="66" rx="23" ry="4" fill="#123754" stroke="none" opacity=".1"/><path fill="#f48169" d="M26 36Q15 34 9 52l16-1 5 5-1 15q17-6 15-17Z"/><path fill="#fff6e7" d="M21 43Q42 5 69 10q2 26-33 48Z"/><path fill="#ff9279" d="M48 14Q59 8 69 10q1 11-4 20Z"/><circle fill="#76d6cb" cx="44" cy="35" r="8"/><path fill="#ffce57" d="M19 52q-6 2-9 17 18-4 17-10Z"/></g>
+</svg>
+</section>
+<section class="formPane">
+<form id="signin" method="post" autocomplete="off">
+<h2>Sign in</h2>
+<p class="explain">Enter your report username and password.</p>
+<label for="user">Username</label>
+<div class="field"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></svg><input type="text" id="user" autocomplete="off" autocapitalize="none" spellcheck="false" autocorrect="off" maxlength="128" required></div>
+<label for="pass">Password</label>
+<div class="field"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg>
+<input type="password" id="pass" autocomplete="off" maxlength="512" required>
+<button type="button" id="show" aria-label="Show password" aria-pressed="false"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.2"/><path class="slash" d="m3 3 18 18"/></svg></button>
+</div>
+<button type="submit" id="submit" disabled><span id="caption">Open report</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+<p role="status" aria-live="polite" id="message"></p>
+<noscript>Enable JavaScript to open this encrypted report.</noscript>
+<p class="access"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 3 6v6c0 5 5 8 9 10 4-2 9-5 9-10V6Z"/><path d="m8 12 3 3 5-6"/></svg>Locks after 15 minutes of inactivity</p>
+</form>
+</section>
+</div>
+<div class="credits"><span>Confidential student records</span><span>Authorised users only</span></div>
+</div>
+</main>
+<script>
+(()=>{
+'use strict';
+const config={"id":"baeaa4f2e479","iterations":2000000,"salt":"tAB5PEsirGoKw9teUkSdG0QLEVDzil0U89IKKckGo+w=","ticket":"4sTmk9ZN1Q3Vubp5ScR9gwPadKOsFxOCatawyFAEvZ/WELFFMSKMQNmNdmLT+N4ZVRFAN4OqPaKyEkKQ","catalogue":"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","embedded":false},by=id=>document.getElementById(id);
+const form=by('signin'),submit=by('submit'),msg=by('message'),user=by('user'),password=by('pass'),show=by('show'),gate=by('gate');
+let current=null,sequence=0;
+const enc=new TextEncoder(),idle=15*60*1000;
+function message(value,isError=false){msg.textContent=value;msg.className=isError?'error':''}
+function reveal(want){password.type=want?'text':'password';show.setAttribute('aria-label',want?'Hide password':'Show password');show.setAttribute('aria-pressed',String(want))}
+show.addEventListener('click',()=>{reveal(password.type==='password');password.focus()});
+function waiting(busy){
+ for(const el of [user,password,submit,show])el.disabled=busy;
+ by('caption').textContent=busy?'Opening…':'Open report';
+ form.setAttribute('aria-busy',String(busy));
+}
+function binary(s){
+ if(typeof Uint8Array.fromBase64==='function')return Uint8Array.fromBase64(s);
+ let t=atob(s),out=new Uint8Array(t.length);
+ for(let i=0;i<t.length;i++)out[i]=t.charCodeAt(i);
+ return out;
+}
+async function unseal(key,data,id){
+ if(data.length<28)throw new Error('Invalid payload');
+ return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:data.subarray(0,12),additionalData:enc.encode('v1/'+config.id+'/'+id),tagLength:128},key,data.subarray(12)));
+}
+async function auth(account,secret){
+ const entry=enc.encode(JSON.stringify([account,secret]));
+ const raw=await crypto.subtle.importKey('raw',entry,'PBKDF2',false,['deriveKey']);
+ entry.fill(0);
+ const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:binary(config.salt),hash:'SHA-256',iterations:config.iterations},raw,{name:'AES-GCM',length:256},false,['decrypt']);
+ const decrypted=await unseal(key,binary(config.ticket),'unlock');
+ const material=await crypto.subtle.importKey('raw',decrypted,'AES-GCM',false,['decrypt']);
+ decrypted.fill(0);
+ return material;
+}
+async function fetchPacket(num){
+ if(config.embedded)return binary(by('packet-'+num).textContent);
+ const address='wr-'+config.id+'-'+String(num).padStart(2,'0')+'.bin';
+ const response=await fetch(address,{credentials:'same-origin',redirect:'error',referrerPolicy:'no-referrer',mode:'same-origin'});
+ if(!response.ok)throw new Error('Unavailable packet');
+ return new Uint8Array(await response.arrayBuffer());
+}
+function unpack(array){return new Blob(array).stream().pipeThrough(new DecompressionStream('gzip'))}
+function lock(reason='Report locked. Sign in to reopen it.'){
+ sequence++;
+ const session=current;
+ current=null;
+ if(session){
+  clearTimeout(session.timer);
+  session.live=false;session.key=null;session.cached=null;
+  if(session.frame){
+   const frame=session.frame;
+   try{frame.contentWindow.clearView()}catch(e){}
+   frame.endSession=null;frame.readDocument=null;frame.remove();session.frame=null;
+  }
+ }
+ gate.hidden=false;document.body.classList.remove('reading');document.title='We Read Lab · Sign in';
+ form.reset();password.value='';user.value='';reveal(false);waiting(false);message(reason);
+ window.scrollTo(0,0);
+}
+function expired(session){
+ if(!session || !session.live || current!==session)return true;
+ if(Date.now()-session.touch>=idle){lock('The report locked after 15 minutes of inactivity.');return true}
+ return false;
+}
+function touch(session){
+ if(expired(session))return;
+ session.touch=Date.now();clearTimeout(session.timer);
+ session.timer=setTimeout(function check(){
+  if(!expired(session))session.timer=setTimeout(check,Math.max(100,idle-(Date.now()-session.touch)+20));
+ },idle+25);
+}
+async function getFile(session,i){
+ if(expired(session)||!Number.isInteger(i)||i<0||i>=session.map.length)throw new Error('Unavailable');
+ const [part,offset,length,kind]=session.map[i];
+ if(session.cached?.part!==part){
+  const data=await fetchPacket(part);
+  if(expired(session))throw new Error('Locked');
+  session.cached={part,data};
+ }
+ const raw=session.cached.data.subarray(offset,offset+length);
+ const bytes=await unseal(session.key,raw,'file-'+i);
+ const type=kind?'application/pdf':'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
+ const body=await new Response(unpack([bytes])).blob();
+ if(expired(session))throw new Error('Locked');
+ return body.slice(0,body.size,type);
+}
+function enter(session,html){
+ const frame=document.createElement('iframe');frame.id='reader';frame.title='We Read Lab report';
+ frame.endSession=()=>{if(current===session){lock();user.focus()}};
+ frame.readDocument=i=>getFile(session,i);
+ session.frame=frame;
+ frame.hidden=true;frame.referrerPolicy='no-referrer';
+ frame.addEventListener('load',()=>{
+  if(expired(session))return;
+  const doc=frame.contentDocument;
+  if(!doc?.querySelector('main h1')){lock('Unable to display the report. Try a current browser.');return}
+  for(const event of ['pointerdown','keydown','touchstart','wheel','scroll','input']){
+   doc.addEventListener(event,()=>touch(session),{capture:true,passive:true});
+  }
+  frame.contentWindow.addEventListener('hashchange',()=>touch(session));
+  touch(session);
+  user.value='';password.value='';form.reset();gate.hidden=true;document.body.classList.add('reading');
+  document.title='We Read Lab · Term 1';frame.hidden=false;frame.focus();
+ },{once:true});
+ frame.srcdoc=html;
+ document.body.appendChild(frame);
+}
+form.addEventListener('submit',async event=>{
+ event.preventDefault();
+ if(current || submit.disabled)return;
+ const attempt=++sequence;
+ waiting(true);reveal(false);message('Checking your details…');
+ let key;
+ try{
+  const pending=auth(user.value,password.value);
+  password.value='';
+  key=await pending;
+ }catch(e){
+  if(attempt===sequence){waiting(false);message('Incorrect username or password. Please try again.',true);password.focus()}
+  return;
+ }
+ if(attempt!==sequence)return;
+ const session=current={live:true,key,touch:Date.now(),map:null,cached:null,timer:null,frame:null};
+ try{
+  message('Opening your report…');
+  const manifest=JSON.parse(new TextDecoder().decode(await unseal(key,binary(config.catalogue),'map')));
+  session.map=manifest.documents;
+  const data=[];
+  for(let i=0;i<manifest.chapters;i++){
+   if(expired(session))return;
+   message('Opening report · '+(i+1)+' of '+manifest.chapters);
+   const chunk=await fetchPacket(i);
+   data.push(await unseal(key,chunk,'chapter-'+i));
+  }
+  const html=await new Response(unpack(data)).text();
+  if(expired(session))return;
+  message('Preparing the report…');enter(session,html);
+ }catch(e){
+  if(current===session){lock('');message('The encrypted report could not be loaded. Check that all its files are available and try again.',true)}
+ }
+});
+window.addEventListener('pagehide',()=>{if(current||submit.disabled)lock('');form.reset()});
+document.addEventListener('visibilitychange',()=>{if(current)expired(current)});
+window.addEventListener('pageshow',()=>{if(current)expired(current)});
+if(!window.isSecureContext||!window.crypto?.subtle||!window.DecompressionStream)message('Use a current browser with HTTPS or open the standalone file locally.',true);
+else if(!config.embedded&&location.protocol==='file:')message('This copy needs a web host. Use the standalone HTML to open the report offline.',true);
+else if(window!==window.top)message('Open this report directly in its own browser tab.',true);
+else waiting(false);
+})();
+
+</script>
+
+</body></html>
